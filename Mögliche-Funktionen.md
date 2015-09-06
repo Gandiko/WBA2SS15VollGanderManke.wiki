@@ -18,7 +18,7 @@ Klickt der User auf den"SignUp"-Button, werden sowahl alles korrekt eingegeben w
 <br/>
 
 ##User Anmelden,Bearbeiten<br/>
-Diese Funktion wird dafür genutzt, dass Profil zu bearbeiten, Equipment hinzuzufügen oder allgemein zu bearbeiten. Durch die oben beschriebene Methode gelangt der User auf ein Profil. Dort hat er die Möglichkeit dieses zu bearbeiten, indem er auf " Kommt noch" klickt. Wenn der Button aktiviert wird, gelangt er auf eine neue Seite. Dort gibt es folgende Eingabemöglichkeiten:<br/>
+Diese Funktion wird dafür genutzt, dass Profil zu bearbeiten, Equipment hinzuzufügen oder allgemein zu bearbeiten. Durch die oben beschriebene Methode gelangt der User auf ein Profil. Dort hat er die Möglichkeit dieses zu bearbeiten, indem er auf "Deine Seite" klickt. Wenn der Button aktiviert wird, gelangt er auf eine neue Seite. Dort gibt es folgende Eingabemöglichkeiten:<br/>
 **Vorname**<br/>
 **Nachname**<br/>
 **Wohnort**<br/>
