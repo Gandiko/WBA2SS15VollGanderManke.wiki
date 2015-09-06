@@ -6,12 +6,16 @@ Im laufe des Projekts kam es zu einigen Schwierigkeiten, welche sich teilweise m
 
 Zu beginn der Veranstaltung gab es einige Probleme mit der Verständigung zwischen dem Team und den Tutoren.Dies fing bereits in der Aufgabenstellung an, bei der die Ziele bzw. Erwartungen nicht deutlich wurden. So wurden die Ersten Projektideen abgelehnt, ohne jedoch die Probleme der Idee genauer zu erläutern. Gegen Ende der Workshop-Phase klappte die Kommunikation dann besser, wodurch das Team sich dann auf das Projekt und dessen Ausarbeitung konzentrieren konnten.
 
-###Kalender(Bearbeiten!)
+###Kalender
 
-Bei einem Verleihsystem stellt sich die Frage, wie man dem User veranschaulichen kann, wann ein Gerät(z.B eine Kamera) zur Verfügung steht und wann nicht. Dafür stellte das Team die Überlegung an einen Kalender zu erstellen, indem man farbig Markiert wann ein Gerät bereits verliehen ist.Dort stieß das Team auf das Problem, dass man in Redis nur String variablen abspeichern kann, was im Konflikt mit der Ursprungsidee stand, da dafür Integer Werte benötigt werden würden, bzw. Nach einigen Recherchen wurde dem Team bewusst das ein Kalender in den gewünschten Vorstellungen außerordentlich aufwendig und damit für den gegebenen Zeitraum zuviel wäre. Auch die Überlegung einen Boolschen Wert in den Code einzubauen, wurde durch die Einschränkung der Datentypen in Redis wieder verworfen.Somit wurden nach einer Ausweichmöglichkeit gesucht zu zeigen, dass ein Gerät nicht Verfügbar ist.Die Lösung war dem Verleiher drei Auswahlmöglichkeiten zu geben, die wären:<br/>
+Bei einem Verleihsystem stellt sich die Frage, wie man dem User veranschaulichen kann, wann ein Gerät(z.B eine Kamera) zur Verfügung steht und wann nicht. Dafür stellte das Team die Überlegung an einen Kalender zu erstellen, indem man farbig Markiert wann ein Gerät bereits verliehen ist.Dort stieß das Team auf das Problem, dass man in Redis nur String variablen abspeichern kann, was im Konflikt mit der Ursprungsidee stand, da dafür Integer Werte benötigt werden würden, bzw. Nach einigen Recherchen wurde dem Team bewusst das ein Kalender in den gewünschten Vorstellungen außerordentlich aufwendig und damit für den gegebenen Zeitraum zuviel wäre. Auch die Überlegung einen Boolschen Wert in den Code einzubauen, wurde durch die Einschränkung der Datentypen in Redis wieder verworfen.Somit wurden nach einer Ausweichmöglichkeit gesucht zu zeigen, dass ein Gerät nicht Verfügbar ist.Die Lösung war dem Verleiher drei Auswahlmöglichkeiten zu geben,welche je nach Auswahl auch farbig markiert werden.Zur Auswahl stehen:<br/>
 *Objekt zur Zeit Verfügbar*<br/>
 *Objekt bereits gebucht*<br/>
 *Objekt zurzeit nicht Verfügbar*<br/>
 Die Idee dahinter war dass der Dienstgeber die Möglichkeit hat, selbst zu entscheiden wann sein Equipment angeboten werden kann. Zu welchem Zeitpunkt es verliehen wird und ob es zu dem Gewünschten Zeitpunkt Verfügbar ist, wird per E-mail Verkehr selbstständig geregelt.
+
+##Ressourcen
+
+Ein weiterer wichtiger Punkt bestand darin die nötigen Ressourcen festzulegen. Diese änderte sich im laufe des Projekts stetig, da sich auch das Projekt veränderte. So standen zu Anfang vor allem Dienstleister wie Beispielsweise Kameramänner, Maskenbildner, Tontechniker uns. im Vordergrund.Später rückten dann eher Gegenstände in den Vordergrund. Bei diesem Prinzip ist das Team auch geblieben, wobei es sich auf  
 
 
