@@ -9,5 +9,5 @@
 [07.Ressourcen](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki/07.Ressourcen)<br/>
 [08.Statuscodes](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki/08.Statuscodes)<br/>
 [09.Restpezifikationen Dienstgeber](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki/09.Restspezifikation-Dienstgeber)<br/>
-[10.Restpezifikationen Dienstnutzer](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki/Restspezifikation-Dienstnutzer)<br/>
+[10.Restpezifikationen Dienstnutzer](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki/10.Restspezifikation-Dienstnutzer)<br/>
 [11.Checkliste](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki/11.Checkliste)<br/>
