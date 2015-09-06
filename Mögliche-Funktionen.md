@@ -3,11 +3,11 @@
 **Zunächst muss die Home-Seite gestartet werde, dies geschieht folgendermaßen:**<br/>
 <br/>
 
-  1. Datenhaltung in gesonderten Tab in der Konsole mit "redis-server" starten			-->Datenhaltung aktivieren
-  2. Dienstgeber in gesondertem Tab in der Konsole mit "node Dienstgeber.js" starten				--> Dienstgeber aktivieren
-  3. Dienstnutzer in gesondertem Tab in der Konsole mit "node Dienstnutzer.js" starten		--> Dienstnutzer aktivieren
-  4.Den Browser starten und "http://localhost:3001/"   eingeben.
-  5.Wenn der User angelegt und man möchte auf sein Profil zugreifen, muss man im Browser eingeben: http://localhost:3001/Userprofile_(Die zugeteilte ID). 
+1. Datenhaltung in gesonderten Tab in der Konsole mit "redis-server" starten         -->Datenhaltung<br/>
+2. Dienstgeber in gesondertem Tab in der Konsole mit "node Dienstgeber.js" starten   --> Dienstgeber<br/>
+3. Dienstnutzer in gesondertem Tab in der Konsole mit "node Dienstnutzer.js" starten --> Dienstnutzer<br/>
+4. Den Browser starten und *"http://localhost:3001/"*   eingeben.<br/>
+5. Wenn der User angelegt und man möchte auf sein Profil zugreifen, muss man im Browser eingeben: *http://localhost:3001/Userprofile_(Die zugeteilte ID)*. 
 
 ##User anlegen<br/>
 Die Funktion "SignIn" fügt der Datenbank einen neuen User hinzu. Um diese Funktion auszulösen muss der User im Header auf die Gleichnamige Funktion klicken ". Durch das aktivieren wird er auf /Signup weitergeleitet.Dort befinden sich zentral folgende Eingabefelder:<br/>
