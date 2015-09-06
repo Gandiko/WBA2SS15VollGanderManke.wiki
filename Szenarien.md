@@ -27,3 +27,5 @@ Die Webanwendung soll den Personen in den vorangegangenen Szenarien helfen:
 1. den Dreh ihrer Filme zu organisieren,
 2. eine übersichtliche Kosten- und Leistungsaufstellung zu erstellen und 
 3. Kontakt mit Professionellen aufzunehmen und diese zu buchen, um ihre Filme zu produzieren.
+
+[Home](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki)<br/>
