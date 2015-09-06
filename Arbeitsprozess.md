@@ -16,6 +16,12 @@ Die Idee dahinter war dass der Dienstgeber die Möglichkeit hat, selbst zu entsc
 
 ##Ressourcen
 
-Ein weiterer wichtiger Punkt bestand darin die nötigen Ressourcen festzulegen. Diese änderte sich im laufe des Projekts stetig, da sich auch das Projekt veränderte. So standen zu Anfang vor allem Dienstleister wie Beispielsweise Kameramänner, Maskenbildner, Tontechniker uns. im Vordergrund.Später rückten dann eher Gegenstände in den Vordergrund. Bei diesem Prinzip ist das Team auch geblieben, wobei es sich auf  
+Ein weiterer wichtiger Punkt bestand darin die nötigen Ressourcen festzulegen. Diese änderte sich im laufe des Projekts stetig, da sich auch das Projekt veränderte. So standen zu Anfang vor allem Dienstleister wie Beispielsweise Kameramänner, Maskenbildner, Tontechniker uns. im Vordergrund.Später rückten dann eher Gegenstände in den Vordergrund. Bei diesem Prinzip ist das Team auch geblieben, wobei es sich auf 7 Ressourcen beschränkt haben, welchen sind:<br/>
+*User*<br/>
+*Verleih*<br/>
+*Kamera*<br/>
+*Objektive*<br/>
+*Stative*<br/>
+*Drohnen*<br/>
 
 
