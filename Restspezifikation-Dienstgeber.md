@@ -58,6 +58,9 @@ Zeigt eine Drohne | /equipments/drohnen/:id | GET |Gibt unter ID folgende Drohne
 Löschen | /equipments/drohnen/:id | delete | Löscht eine Drohne | text/plain | text plain
 
 
+[Home](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki)<br/>
+
+
 
 
 
