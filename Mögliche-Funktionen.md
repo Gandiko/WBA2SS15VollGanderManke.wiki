@@ -38,3 +38,6 @@ Diese Funktion wird dafür genutzt, dass Profil zu bearbeiten, Equipment hinzuzu
 Werden die Daten submitted, werden auch diese wieder in der Datenbank hinterlegt und befinden sich dann im Userprofile.<br/> 
 Darüberhinaus gibt es die Möglichkeit neues Equipment anzulegen bzw. dieses zu bearbeiten.
 Dafür muss der User auf den Button "XY" klicken. 
+
+
+[Home](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki)<br/>
