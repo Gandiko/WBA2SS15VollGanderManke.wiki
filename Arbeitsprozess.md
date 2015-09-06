@@ -36,6 +36,6 @@ Dem Team war es wichtig ein Webdesign zu erstellen, welches möglichst selbsterk
 
 ##Das Ratingsystem
 
-Wie bereits erwähnt wurden sich einige Webpages für Research zwecke angesehen. Bei diesem Prozess entstand die Idee ein Rating System anzulegen. Das soll dazu dienen um das Equipment und gegebenenfalls auch den User selbst. Das Team stellte die Überlegung an, dass wenn man einen Gegenstand kaufen/leihen möchte, gerne mehr über den Zustand und Zuverlässigkeit des Anbieters möchte.     
+Wie bereits erwähnt wurden sich einige Webpages für Research zwecke angesehen. Bei diesem Prozess entstand die Idee ein Rating System anzulegen. Das soll dazu dienen um das Equipment zu bewerten. Das Team stellte die Überlegung an, dass wenn man einen Gegenstand kaufen/leihen möchte, gerne mehr über den Zustand erfahren würde und zwar am Besten von Personen, die dieses bereits genutzt haben.     
 
 
