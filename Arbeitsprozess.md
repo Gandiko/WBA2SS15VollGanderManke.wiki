@@ -8,5 +8,10 @@ Zu beginn der Veranstaltung gab es einige Probleme mit der Verständigung zwisch
 
 ###Kalender(Bearbeiten!)
 
-Bei einem Verleihsystem stellt sich die Frage, wie man dem User veranschaulichen kann, wann ein Gerät(z.B eine Kamera) zur Verfügung steht und wann nicht. Dafür stellte das Team die Überlegung an einen Kalender zu erstellen, indem man farbig Markiert wann ein Gerät bereits verliehen ist.Dort stieß das Team auf das Problem, dass man in Redis nur String variablen abspeichern kann, was im Konflikt mit der Ursprungsidee stand, da dafür Integer Werte benötigt werden würden, bzw. Nach einigen Recherchen wurde dem Team bewusst das ein Kalender in den gewünschten Vorstellungen außerordentlich aufwendig und damit für den gegebenen Zeitraum zuviel wäre. Somit wurden nach einer Ausweichmöglichkeit gesucht zu zeigen, dass ein Gerät nicht Verfügbar ist. Die Lösung war einfach einen Boolean zu erstellen, der bewirkt das ein Gerät nur noch dann angezeigt wird, wenn es auf "True/False" steht.
+Bei einem Verleihsystem stellt sich die Frage, wie man dem User veranschaulichen kann, wann ein Gerät(z.B eine Kamera) zur Verfügung steht und wann nicht. Dafür stellte das Team die Überlegung an einen Kalender zu erstellen, indem man farbig Markiert wann ein Gerät bereits verliehen ist.Dort stieß das Team auf das Problem, dass man in Redis nur String variablen abspeichern kann, was im Konflikt mit der Ursprungsidee stand, da dafür Integer Werte benötigt werden würden, bzw. Nach einigen Recherchen wurde dem Team bewusst das ein Kalender in den gewünschten Vorstellungen außerordentlich aufwendig und damit für den gegebenen Zeitraum zuviel wäre. Auch die Überlegung einen Boolschen Wert in den Code einzubauen, wurde durch die Einschränkung der Datentypen in Redis wieder verworfen.Somit wurden nach einer Ausweichmöglichkeit gesucht zu zeigen, dass ein Gerät nicht Verfügbar ist.Die Lösung war dem Verleiher drei Auswahlmöglichkeiten zu geben, die wären:
+**Objekt zur Zeit Verfügbar**<br/>
+**Objekt bereits gebucht **<br/>
+**Objekt zurzeit nicht Verfügbar**<br/>
+Die Idee dahinter war dass der Dienstgeber die Möglichkeit hat, selbst zu entscheiden wann sein Equipment angeboten werden kann. Zu welchem Zeitpunkt es verliehen wird und ob es zu dem Gewünschten Zeitpunkt Verfügbar ist, wird per E-mail Verkehr selbstständig geregelt.
+
 
