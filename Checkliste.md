@@ -19,3 +19,5 @@ es, wenn auf Fehlersituationen des Dienstanbieters sinnvoll reagiert würde.
 - Es ist ein ein Browser-basiertes GUI implementiert. Schön wäre es wenn hier
 auch eine asynchrone Browser-HTTP-Server-Interaktion über Web Sockets (faye)
 vorgesehen und umgesetzt ist.
+
+[Home](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki)<br/>
