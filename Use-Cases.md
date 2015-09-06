@@ -177,6 +177,8 @@ Misserfolg! Peter konnte keine Sterne Verteilen und muss es erneut probieren
 
 **end:** Equipment Rezession
 
+[Home](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki)<br/>
+
 
 
 
