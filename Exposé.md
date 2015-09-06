@@ -18,6 +18,8 @@ Bei diesem Verleihsystem ist es möglich ein Userprofile zu erstellen, Equipment
 **Drohnen**<br/>
 **Beleuchtung**<br/>
 Die Seite kann von den Usern selbst Aktualisiert, sprich bearbeitet werden.Dort ist es möglich ein Equipment zu löschen, neu anzulegen oder die Daten zu ändern. Zudem kann der User sein eigenes Profil bearbeiten und noch einige Daten hinzufügen.Falls es zu Eingabefehlern kommt, wird dies durch eine passende Nachricht mitgeteilt.
+
+[Home](https://github.com/Gandiko/WBA2SS15VollGanderManke/wiki)<br/>
   
 
 
