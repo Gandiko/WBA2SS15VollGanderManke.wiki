@@ -39,16 +39,6 @@ Zeigt ein Beleuchtungsmittel | /equipments/light/:id | GET |Gibt unter ID folgen
 Löschen | /equipments/light/:id | delete | Löscht ein Beleuchtungsmittel | text/plain | text plain
 
 
-## Stativ
-Name | Ressource | Methode | Semantik | content-type(req) | content-type(res)
---- | --- | --- | --- | --- | --- 
-Erstelle Stativ | /equipments/stative | Get | Legt ein Stativ an | application/json | application/json
-Zeige alle Stative | /equipments/stative | Post | Gibt alle Stative aus | text/plain | application/json
-Aktualisierung | /equipments/stative/:id | PUT | Aktualisiert die Informationen eines Stativs | application/json | application/json 
-Zeigt ein Stativ | /equipments/stative/:id | GET |Gibt unter ID folgendes Stativ aus | application/json| application/json oder status 404
-Löschen | /equipments/stative/:id | delete | Löscht ein Stativ | text/plain | text plain
-
-
 ## Halterung
 Name | Ressource | Methode | Semantik | content-type(req) | content-type(res)
 --- | --- | --- | --- | --- | --- 
