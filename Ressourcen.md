@@ -5,6 +5,14 @@
 * Name : String
 * Wohnort: String
 
+**Verleih**
+* ID: integer
+* ID vom Equipment: Integer
+* Der Besitzer vom : String (Wird über den Usernamen geholt)
+* Der Ausleiher(Username) wird gespeichert: String
+* Zeitraum von und Zeitraum bis: String
+
+
 **Unterressource Kameras**
 * ID : integer (wird vom System vergeben)
 * Hersteller : String
